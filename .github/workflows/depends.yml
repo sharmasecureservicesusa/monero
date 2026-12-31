@@ -1,7 +1,6 @@
 name: ci/gh-actions/depends
 
-on: [push, pull_request]
-
+on: workflow_dispatch
 jobs:
   build-macos:
     runs-on: ubuntu-18.04
